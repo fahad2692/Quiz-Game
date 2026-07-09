@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Quiz — Layout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- START SCREEN -->
+    <div class="column start-module">
+      <div class="card">
+        <div class="icon-circle">🏆</div>
+        <h1 class="title">Simple Quiz</h1>
+
+        <div class="pill yellow highest-score">🏆 Highest Score: 6/10</div>
+        <hr class="divider">
+
+        <label class="field-label">Select Number of Questions</label>
+        <div class="input-wrap">
+          <input class="no-of-questions" type="text" placeholder="Enter number (1 - 10)">
+          <span class="slider-icon">⇅</span>
+        </div>
+
+        <button class="btn-primary start-btn">Start Quiz</button>
+
+        <div class="spacer"></div>
+        <div class="tip">💡 Try to beat your highest score!</div>
+      </div>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div class="column questions-module hidden">
+      <div class="card">
+        <div class="quiz-header">
+          <span class="progress">Question 3/10</span>
+          <span class="timer"></span>
+        </div>
+
+        <div class="progress-row">
+          <div class="progress-track"><div class="progress-fill"></div></div>
+          <span class="progress-pct">30%</span>
+        </div>
+
+        <div class="question-box">
+          <p class="question-text">Which planet is known as the Red Planet?</p>
+
+          <div class="options">
+          </div>
+
+        </div>
+
+        <button class="btn-primary next-btn">Next Question</button>
+      </div>
+    </div>
+
+    <!-- SCORE SCREEN -->
+    <div class="column score-module hidden">
+      <div class="card">
+        <div class="icon-circle">🏆</div>
+        <h1 class="title">Quiz Completed!</h1>
+        <p style="text-align:center;color:var(--purple-700);font-weight:700;margin-top:-10px;margin-bottom:20px;">🎉 Great Job! 🎉</p>
+
+        <div class="score-box">
+          <div class="label">Current Score</div>
+          <div class="value current-score ">6</div>
+        </div>
+
+        <div class="pill yellow high-score">🏆 Highest Score: 1</div>
+
+        <div class="stats-row">
+          <div class="stat-card correct">
+            <div class="stat-label"><span class="badge-dot green">✓</span> Correct</div>
+            <div class="stat-value correct-score">6</div>
+          </div>
+          <div class="stat-card incorrect">
+            <div class="stat-label"><span class="badge-dot red">✕</span> Incorrect</div>
+            <div class="stat-value incorrect-score">4</div>
+          </div>
+        </div>
+
+        <button class="btn-primary play-again-btn">Play Again</button>
+        <!-- <div class="home-link">🏠 Back to Home</div> -->
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
